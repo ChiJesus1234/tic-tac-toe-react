@@ -1,0 +1,56 @@
+.container {
+  text-align: center;
+}
+
+.header {
+  text-align: center;
+  width: 100%;
+}
+
+.title {
+  font-size: 32px;
+}
+
+.game {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.board-row {
+  display: flex;
+}
+
+.square {
+  width: 80px;
+  height: 80px;
+  font-size: 30px;
+  margin: 5px;
+  border: 2px solid black;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.square:active {
+  transform: scale(0.9);
+}
+
+.square.X {
+  color: red;
+}
+
+.square.O {
+  color: blue;
+}
+
+.moves-container {
+  max-height: 250px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.active-move {
+  font-weight: bold;
+  background-color: #ddd;
+}
